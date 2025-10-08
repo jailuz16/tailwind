@@ -1,0 +1,10 @@
+# docker-compose-build.yml
+version: "3.9"
+
+services:
+  crud-tailwind:
+    build: .
+    container_name: crud-tailwind-app
+    ports:
+      - "8082:80"
+    restart: always

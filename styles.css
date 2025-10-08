@@ -1,0 +1,12 @@
+/* Personalización opcional para Tailwind */
+body {
+  scroll-behavior: smooth;
+}
+
+#todos-container > div {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#todos-container > div:hover {
+  transform: scale(1.01);
+}

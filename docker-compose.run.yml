@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  crud-tailwind:
+    image: tu_usuario_docker/crud-tailwind:latest
+    container_name: crud-tailwind-app
+    ports:
+      - "8082:80"
+    restart: always
